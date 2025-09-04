@@ -1,0 +1,61 @@
+/* File: src/components/communication/MessageBox.css */
+
+.message-box-container {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.message-box-title {
+  color: #007bff; /* A different color to distinguish it */
+  margin-top: 0;
+  text-align: center;
+}
+
+.message-thread {
+  border: 1px solid #eee;
+  border-radius: 4px;
+  height: 150px; /* Fixed height for now */
+  padding: 10px;
+  margin-bottom: 15px;
+  overflow-y: auto; /* Allows scrolling for future messages */
+}
+
+.message-placeholder {
+  color: #888;
+  font-style: italic;
+}
+
+.message-input-area {
+  display: flex;
+}
+
+.message-input-area textarea {
+  flex-grow: 1;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.message-input-area button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.message-input-area button:hover {
+  background-color: #0056b3;
+}
